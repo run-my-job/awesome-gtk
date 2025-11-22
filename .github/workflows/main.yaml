@@ -1,15 +1,9 @@
 name: Lint
-on:
-  pull_request:
-    branches:
-    - trunk
-  push:
-    branches:
-    - trunk
+on: push
 jobs:
   lint:
     name: Lint
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v2
         with:
